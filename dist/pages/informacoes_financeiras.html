@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ocean | Informações Financeiras</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body class="min-h-screen bg-[#243757] flex items-center justify-center p-4">
+
+  <main class="relative w-full max-w-md md:max-w-3xl overflow-hidden shadow-2xl bg-white/95 p-6 md:p-10">
+
+    <div class="text-center mb-8">
+      <h1 class="text-3xl md:text-4xl font-bold text-[#243757]">
+        Informações Financeiras
+      </h1>
+
+      <p class="text-sm md:text-base text-[#665e52] mt-2">
+        Preencha suas informações para personalizar sua experiência no Ocean.
+      </p>
+    </div>
+
+    <form class="space-y-6">
+
+      <div>
+        <label class="block text-center font-semibold text-[#243757] mb-2">
+          Salário mensal
+        </label>
+
+        <div class="flex items-center gap-3 border border-[#c2b79b] rounded-xl px-4 py-3 focus-within:ring-2 focus-within:ring-[#3a5f6f]">
+          <span class="w-9 h-9 flex items-center justify-center rounded-full bg-green-100 text-green-600 font-bold">
+            R$
+          </span>
+
+          <input
+            type="number"
+            min="0"
+            placeholder="Ex: 2400"
+            required
+            class="w-full bg-transparent outline-none text-center text-[#243757] placeholder:text-gray-400"
+          />
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-center font-semibold text-[#243757] mb-2">
+          Dívidas totais
+        </label>
+
+        <div class="flex items-center gap-3 border border-[#c2b79b] rounded-xl px-4 py-3 focus-within:ring-2 focus-within:ring-[#3a5f6f]">
+          <span class="w-9 h-9 flex items-center justify-center rounded-full bg-red-100 text-red-500 font-bold">
+            ▣
+          </span>
+
+          <input
+            type="number"
+            min="0"
+            placeholder="Ex: 1700"
+            required
+            class="w-full bg-transparent outline-none text-center text-[#243757] placeholder:text-gray-400"
+          />
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-center font-semibold text-[#243757] mb-2">
+          Meta de economia
+        </label>
+
+        <div class="flex items-center gap-3 border border-[#c2b79b] rounded-xl px-4 py-3 focus-within:ring-2 focus-within:ring-[#3a5f6f]">
+          <span class="w-9 h-9 flex items-center justify-center rounded-full bg-purple-100 text-purple-500 font-bold">
+            ◎
+          </span>
+
+          <input
+            type="number"
+            min="0"
+            placeholder="Ex: 1000"
+            required
+            class="w-full bg-transparent outline-none text-center text-[#243757] placeholder:text-gray-400"
+          />
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-center font-semibold text-[#243757] mb-2">
+          Reserva de emergência
+        </label>
+
+        <div class="flex items-center gap-3 border border-[#c2b79b] rounded-xl px-4 py-3 focus-within:ring-2 focus-within:ring-[#3a5f6f]">
+          <span class="w-9 h-9 flex items-center justify-center rounded-full bg-blue-100 text-blue-500 font-bold">
+            ◇
+          </span>
+
+          <input
+            type="number"
+            min="0"
+            placeholder="Ex: 10000"
+            required
+            class="w-full bg-transparent outline-none text-center text-[#243757] placeholder:text-gray-400"
+          />
+        </div>
+      </div>
+
+      <a
+  href="./dashbord.html"
+  class="block w-full bg-[#3a5f6f] text-white py-3 rounded-xl font-bold text-center hover:bg-[#243757] transition"
+>
+  Criar conta
+</a>
+      
+    
+
+    </form>
+
+  </main>
+
+</body>
+</html>

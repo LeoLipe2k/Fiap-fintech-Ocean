@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ocean | Criar Conta</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body class="min-h-screen bg-[#243757] flex items-center justify-center p-4 antialiased">
+
+  <main class="relative w-full max-w-sm md:max-w-5xl overflow-hidden shadow-2xl bg-[#243757]">
+    <!-- Conteúdo principal -->
+    <section class="relative z-10 flex flex-col md:flex-row w-full h-full">
+      
+      <!-- Lado Esquerdo: Textos de Boas-Vindas -->
+      <div class="flex-1 flex flex-col justify-center items-center text-center px-8 pt-10 pb-6 md:py-10 text-white select-none"> 
+  <h1 class="text-5xl font-bold mb-4 tracking-tight"> ocean </h1> 
+  <p class="text-[#dad5b7]/90 text-sm max-w-xs leading-relaxed"> comece a navegar rumo à sua liberdade financeira. </p> 
+</div>
+
+
+      <!-- Lado Direito: Formulário de Cadastro -->
+      <div class="flex-1 flex items-center justify-center px-5 pb-8 md:p-10">
+        <form class="w-full max-w-md bg-white/95 text-[#243757] rounded-3xl p-6 md:p-8 shadow-xl">
+          
+          <div class="mb-6">
+            <h2 class="text-2xl md:text-3xl font-bold mb-2">
+              Criar conta
+            </h2>
+            <p class="text-sm text-[#665e52]">
+              Organize seus gastos, metas e investimentos.
+            </p>
+          </div>
+
+          <!-- Campos do Formulário -->
+          <div class="space-y-4">
+            <div>
+              <label class="text-sm font-semibold block">Nome completo</label>
+              <input type="text" placeholder="Digite seu nome" required
+                class="w-full mt-1 px-4 py-3 rounded-xl border border-[#c2b79b] outline-none focus:ring-2 focus:ring-[#3a5f6f] transition" />
+            </div>
+
+            <div>
+              <label class="text-sm font-semibold block">E-mail</label>
+              <input type="email" placeholder="Digite seu e-mail" required
+                class="w-full mt-1 px-4 py-3 rounded-xl border border-[#c2b79b] outline-none focus:ring-2 focus:ring-[#3a5f6f] transition" />
+            </div>
+
+            <div>
+              <label class="text-sm font-semibold block">Senha</label>
+              <input type="password" placeholder="Crie uma senha" minlength="6" required
+                class="w-full mt-1 px-4 py-3 rounded-xl border border-[#c2b79b] outline-none focus:ring-2 focus:ring-[#3a5f6f] transition" />
+            </div>
+
+            <div>
+              <label class="text-sm font-semibold block">Confirmar senha</label>
+              <input type="password" placeholder="Confirme sua senha" minlength="6" required
+                class="w-full mt-1 px-4 py-3 rounded-xl border border-[#c2b79b] outline-none focus:ring-2 focus:ring-[#3a5f6f] transition" />
+            </div>
+          </div>
+
+          <!-- Termos e Condições -->
+          <label class="flex items-start gap-2 text-xs text-[#665e52] my-6 cursor-pointer select-none">
+            <input type="checkbox" required class="mt-0.5 rounded border-gray-300 text-[#3a5f6f] focus:ring-[#3a5f6f]" />
+            <span>
+              Li e concordo com os <a href="#" class="font-semibold underline hover:text-[#3a5f6f]">Termos de Uso</a> e <a href="#" class="font-semibold underline hover:text-[#3a5f6f]">Política de Privacidade</a>.
+            </span>
+          </label>
+
+          <!-- Botão Principal -->
+          <a href="./informacoes_financeiras.html"
+            class="block w-full bg-[#3a5f6f] text-white py-3 rounded-xl font-bold text-center hover:bg-[#243757] transition duration-200 shadow-md hover:shadow-lg">
+            Criar conta
+          </a>
+
+          <!-- Divisor -->
+          <div class="flex items-center gap-3 my-6">
+            <div class="h-px flex-1 bg-gray-200"></div>
+            <span class="text-xs text-gray-400 font-medium uppercase tracking-wider">ou</span>
+            <div class="h-px flex-1 bg-gray-200"></div>
+          </div>
+
+          <button type="button"
+            class="w-full border border-gray-300 rounded-xl py-3 flex items-center justify-center gap-3 hover:bg-gray-50 transition cursor-pointer">
+            <span class="font-black text-red-500 text-lg font-mono">G</span>
+            <span class="font-medium text-sm text-gray-700">Continuar com Google</span>
+          </button>
+
+          <p class="text-xs text-center mt-6 text-[#665e52]">
+            Já possui uma conta?
+            <a href="../index.html" class="font-bold text-[#3a5f6f] hover:underline">
+              Entrar
+            </a>
+          </p>
+          
+        </form>
+      </div>
+      
+    </section>
+  </main>
+
+</body>
+</html>
